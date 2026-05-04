@@ -1,6 +1,8 @@
 The Redmine Issue Done Ratio Plugin  [![Test with Redmine](https://github.com/jkraemer/redmine_percent_done/actions/workflows/redmine.yml/badge.svg)](https://github.com/jkraemer/redmine_percent_done/actions/workflows/redmine.yml)
 ===================================
 
+Supports Redmine 6.1.
+
 This plugin allows to enforce a certain setting for the `done_ratio` issue
 field for just some Issue statuses, while keeping the ability to manually set
 the done ratio.
@@ -43,4 +45,3 @@ Public License for more details.
 
 You should have received a copy of the GNU General Public License along with
 the plugin. If not, see [www.gnu.org/licenses](https://www.gnu.org/licenses/).
-
